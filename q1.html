@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Light/Dark Toggle</title>
+  <link rel="stylesheet" href="q1.css">
+</head>
+<body>
+  <div class="container" id="myContainer">
+    <p>This is a simple container.</p>
+    <button onclick="toggleMode()">Toggle Mode</button>
+  </div>
+
+  <script>
+    function toggleMode() {
+      document.getElementById("myContainer").classList.toggle("dark");
+    }
+  </script>
+</body>
+</html>

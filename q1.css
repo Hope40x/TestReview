@@ -1,0 +1,49 @@
+    #myDiv {
+      width: 250px;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      background-color: white;
+      color: black;
+      transition: all 0.3s ease; /* smooth transition */
+    }
+
+    /* Dark mode class */
+    .dark-mode {
+      background-color: black;
+      color: white;
+    }
+        /* Container styles */
+    .container {
+      width: 300px;
+      padding: 20px;
+      margin: 50px auto;
+      text-align: center;
+      border-radius: 10px;
+      background-color: #f0f0f0; /* Light background */
+      color: #000; /* Dark text */
+      transition: all 0.3s ease;
+    }
+
+    /* Dark mode styles */
+    .dark {
+      background-color: #333;
+      color: #fff;
+    }
+
+    /* Button styles */
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
